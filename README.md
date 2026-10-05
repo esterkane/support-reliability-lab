@@ -1,20 +1,24 @@
 # Support Reliability Lab
 
-A multi-tenant **Next.js** application on Vercel, reframed as a support engineer's
-**incident lab**. One deployment serves many tenants via host-based routing; an admin
-console toggles deterministic, reproducible, observable, documented incidents — so you
-can demonstrate the full support loop: reproduce → observe → root-cause → fix →
-regression test → runbook.
+A hands-on engineering troubleshooting lab for practising **diagnosis, evidence gathering, observability, safe fixes, regression testing, and technical communication**.
 
-Built as a portfolio project for a **Vercel Senior Customer Support Engineer** role.
-See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the design. (The underlying
-strategy notes are kept locally and are not part of this repo.)
+The project is a multi-tenant **Next.js** application on Vercel with deterministic incident scenarios. An admin console can toggle reproducible failures so an engineer can work through the full troubleshooting loop:
 
-## Why this is relevant to the role
-It exercises the exact terrain of Vercel support tickets — host routing, custom domains
-and wildcard DNS, serverless timeouts, cache behavior, and trace-based debugging — and
-pairs each failure with a customer-facing runbook. It demonstrates building internal
-tooling/scripts and writing durable docs, the two things the role calls out most.
+**observe → hypothesise → test → fix → verify → explain**
+
+This originally started as a portfolio project for a Vercel Senior Customer Support Engineer role, but its broader purpose is to make technical troubleshooting visible and repeatable rather than treating support as a collection of one-off answers.
+
+## What this project demonstrates
+
+- turning vague symptoms into reproducible failure scenarios
+- deciding what evidence to collect before changing the system
+- using traces, logs, HTTP behaviour, DNS checks, and performance signals to narrow scope
+- writing regression tests so a fix can be verified rather than assumed
+- using CI/CD checks to protect against reintroducing known failures
+- documenting the reasoning as runbooks that another engineer can reuse
+- using AI coding tools within bounded, testable workflows
+
+The goal is not to memorise fixes. It is to practise a transferable debugging process.
 
 ## Screens
 
